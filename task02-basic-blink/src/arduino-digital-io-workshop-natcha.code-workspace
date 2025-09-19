@@ -1,0 +1,16 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"name": "task01-pinout-analysis",
+			"path": "../../task01-pinout-analysis"
+		},
+		{
+			"name": "task02-basic-blink",
+			"path": ".."
+		}
+	],
+	"settings": {}
+}
